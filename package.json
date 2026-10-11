@@ -9,6 +9,6 @@
     "ava": "^6.4.1"
   },
   "dependencies": {
-    "better-sqlite3": "^13.0.3"
+    "yaml": "^2.9.1"
   }
 }

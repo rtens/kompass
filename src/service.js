@@ -11,7 +11,7 @@ export default class Service {
   }
 
   async execute(command, content) {
-    await this._handle('command', command, content)
+    return this._handle('command', command, content)
   }
 
   async _handle(type, message, content) {
