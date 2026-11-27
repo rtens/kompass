@@ -1,7 +1,7 @@
 export default class Handler {
 
-  constructor(store) {
-    this.store = store
+  constructor(service) {
+    this.service = service
   }
 
   async handle(content) {

@@ -2,8 +2,7 @@ export default class Service {
 
   constructor(store) {
     this.store = store
-    store.init('goals')
-    store.init('connections')
+    store.init('nodes')
   }
 
   async answer(query, content = null) {
@@ -22,6 +21,6 @@ export default class Service {
     } catch {
       throw new Error(`Unknown ${type}: ${message}`)
     }
-    return new Handler(this.store).handle(content)
+    return new Handler(this).handle(content)
   }
 }

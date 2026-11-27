@@ -27,7 +27,7 @@ export default class Store {
   }
 
   get(bucket, key) {
-    const {value} = this.db.prepare(
+    const { value } = this.db.prepare(
       `SELECT * FROM ${bucket} WHERE key = ?`
     ).get(key)
     return JSON.parse(value)
@@ -36,7 +36,7 @@ export default class Store {
   all(bucket) {
     const map = {}
     const all = this.db.prepare(
-      `SELECT * FROM ${bucket} ORDER BY key`
+      `SELECT * FROM ${bucket}`
     ).all()
     for (const { key, value } of all) {
       map[key] = JSON.parse(value)
