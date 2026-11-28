@@ -2,22 +2,41 @@
 
 ## Current
 
-#### Add Project 
+#### Manage Projects: Change Project Properties
+Change Name
+Add Tag
+Remove Tag
+Set start date
+Set due date
 
 
 ## Planned
 
 ### Manage Projects
 
-#### List Projects by Tags
+#### Manage Project Requirements
+Add Action
+Add Requirement
+Remove Requirement
+Add Dependency
+Remove Dependency
 
-#### View Project
+#### Complete Actions
+Complete
+Uncomplete
 
-#### Change Project properties
-
-#### Manage Project requirements
+#### Waiting Actions
+Set Driver
+Remove Driver
 
 #### Manage operational views
+Pending Projects
+Pending Actions
+Todays Actions
+Waiting Projects
+Potential Projects
+Active Projects
+Deferred Projects
 
 
 ## Potential
