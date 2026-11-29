@@ -10,8 +10,6 @@
 
 ### Projects
 
-#### List filters by dates
-
 #### Requirements
 Add Action
 Add Requirement
