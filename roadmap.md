@@ -2,13 +2,6 @@
 
 ## Current
 
-#### Manage Projects: Change Project Properties
-Change Name
-Add Tag
-Remove Tag
-Set start date
-Set due date
-
 
 ## Planned
 

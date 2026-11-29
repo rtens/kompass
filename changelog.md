@@ -1,9 +1,30 @@
 # Changelog
 
+## 2026-11-29
+
+### Projects: Change Project Properties
+Change Name
+- changes node name
+Add Tag
+- adds a tag
+- ignores duplicates
+Remove Tag
+- removes a tag
+- ignores nonexistent tag
+Set start date
+- sets the start date
+- ensures valid date
+Set due date
+- sets the due date
+- ensures valid date
+
 ## 2026-11-27
 
-### Manage Projects: List filters by Tags
+### Projects: List filters by Tags
+List
+- filters by tags
 
-### Manage Projects: Add Project
+### Projects: Add Project
+Add Project
 - Adds Projects
 - Ensures valid dates
