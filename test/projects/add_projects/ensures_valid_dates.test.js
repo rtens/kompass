@@ -1,6 +1,6 @@
 import test from 'ava'
-import Service from '../../../src/service.js'
-import Store from '../../../src/store.js'
+import Service from '#src/service.js'
+import Store from '#src/store.js'
 
 test('with invalid start date', async t => {
   const service = new Service(Store.in_memory())

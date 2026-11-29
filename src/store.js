@@ -26,6 +26,14 @@ export default class Store {
     ).run(key, JSON.stringify(value))
   }
 
+  put(bucket, key, value) {
+    this.db.prepare(
+      `UPDATE ${bucket}
+       SET value = ?
+       WHERE key = ?`
+    ).run(JSON.stringify(value), key)
+  }
+
   get(bucket, key) {
     const { value } = this.db.prepare(
       `SELECT * FROM ${bucket} WHERE key = ?`

@@ -10,5 +10,8 @@
   },
   "dependencies": {
     "yaml": "^2.9.1"
+  },
+  "imports": {
+    "#src/*.js": "./src/*.js"
   }
 }

@@ -1,6 +1,6 @@
 import test from 'ava'
-import Service from '../../../src/service.js'
-import Store from '../../../src/store.js'
+import Service from '#src/service.js'
+import Store from '#src/store.js'
 
 test('without name', async t => {
   const service = new Service(Store.in_memory())
@@ -82,4 +82,3 @@ test('with start and due dates', async t => {
     due: '2012-01-01'
   }])
 })
-
