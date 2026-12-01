@@ -18,8 +18,8 @@ export default class Service {
     try {
       const module = await import(`./${type}/${message}.js`)
       Handler = module.default
-    } catch {
-      throw new Error(`Unknown ${type}: ${message}`)
+    } catch (cause) {
+      throw new Error(`Unknown ${type}: ${message} (${cause})`)
     }
     return new Handler(this).handle(content)
   }

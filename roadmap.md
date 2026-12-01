@@ -2,13 +2,7 @@
 
 ## Current
 
-### Projects: Requirements: Add Action
-
-## Planned
-
-### Projects
-
-#### Requirements
+### Projects: Requirements
 Add Action
 Add Requirement
 Remove Requirement
@@ -17,6 +11,10 @@ Remove Dependency
 Filter by type
 List pending Actions
 List pending Projects
+
+## Planned
+
+### Project
 
 #### Complete Actions
 Complete

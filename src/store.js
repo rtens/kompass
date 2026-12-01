@@ -26,6 +26,11 @@ export default class Store {
     ).run(key, JSON.stringify(value))
   }
 
+  add_node(node) {
+    this.add('nodes', node.id, node)
+    return node
+  }
+
   put(bucket, key, value) {
     this.db.prepare(
       `UPDATE ${bucket}
@@ -34,11 +39,19 @@ export default class Store {
     ).run(JSON.stringify(value), key)
   }
 
+  put_node(node) {
+    this.put('nodes', node.id, node)
+  }
+
   get(bucket, key) {
     const { value } = this.db.prepare(
       `SELECT * FROM ${bucket} WHERE key = ?`
     ).get(key)
     return JSON.parse(value)
+  }
+
+  get_node(id) {
+    return this.get('nodes', id)
   }
 
   all(bucket) {
@@ -54,5 +67,11 @@ export default class Store {
 
   values(bucket) {
     return Object.values(this.all(bucket))
+  }
+
+  update_node(id, update) {
+    const node = this.get_node(id)
+    update(node)
+    this.put_node(node)
   }
 }
