@@ -22,8 +22,12 @@ function matches(value, filter) {
     return value > filter.$greater
   if ('$has' in filter)
     return value.includes(filter.$has)
-  if ('$all' in filter)
-    return filter.$all.every(f => value.includes(f))
+  if ('$and' in filter)
+    return filter.$and.every(f => matches(value, f))
+  if ('$or' in filter)
+    return filter.$or.some(f => matches(value, f))
+  if ('$not' in filter)
+    return !matches(value, filter.$not)
   return Object.keys(filter)
     .every(k => matches(value[k], filter[k]))
 }

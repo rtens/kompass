@@ -2,10 +2,6 @@
 
 ## Current
 
-### Projects: List filters by tag
-- $and instead of $all
-- $not operator
-
 ## Planned
 
 ### Projects

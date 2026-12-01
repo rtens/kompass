@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01
+
+### Project: List filters by tag
+- $and instead of $all
+- $not operator
+
 ## 2026-11-29
 
 #### List filters by dates
